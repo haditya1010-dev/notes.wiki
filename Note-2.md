@@ -22,9 +22,9 @@ Example:
 **FIRST** dan **NEXT** masing-masing adalah sinonim sehingga dapat digunakan secara bergantian. 
 
 
-Cara hitung OFFSET
+**Cara hitung OFFSET**
 
-**PageSize * (PageNumber-1)**
+> PageSize*(PageNumber-1)
 
 
 ## 2. ROW_NUMBER()
@@ -51,17 +51,17 @@ Example:
 > WHERE	RowNumber >= @Offset  AND RowNumber <= @Limit
 
 
-Cara hitung @Offset
+**Cara hitung @Offset**
 
-**PageSize** * **(PageNumber-1)+1**
-
-
-Cara hitung @Limit
-
-**(PageSize*****PageNumber)**
+> PageSize*(PageNumber-1)+1
 
 
-Example :
+**Cara hitung @Limit**
+
+> (PageSizePageNumber)
+
+
+**Example :**
 
 PageSize = 10
 
