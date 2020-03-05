@@ -17,15 +17,15 @@ Example:
 > OFFSET 10 ROWS 
 > FETCH NEXT 10 ROWS ONLY;
 
-
-	
 **OFFSET**: Menentukan jumlah rows untuk di lewati/skip. Mandatory
 **FETCH**: Menentukan jumlah rows yang akan di tampilkan. Optional
 **FIRST** dan **NEXT** masing-masing adalah sinonim sehingga dapat digunakan secara bergantian. 
 
+
 Cara hitung OFFSET
 
 **PageSize * (PageNumber-1)**
+
 
 ## 2. ROW_NUMBER()
 
@@ -50,14 +50,16 @@ Example:
 > FROM	Agrements
 > WHERE	RowNumber >= @Offset  AND RowNumber <= @Limit
 
-	
+
 Cara hitung @Offset
 
 **PageSize** * **(PageNumber-1)+1**
 
+
 Cara hitung @Limit
 
 **(PageSize*****PageNumber)**
+
 
 Example :
 
