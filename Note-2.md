@@ -1,22 +1,19 @@
-Welcome to the notes wiki!
-Add Pagination to the SQL Query 
+# Pagination to the SQL Query 
 
-Ada 2 contoh query paginaton
-1. OFFSET dan FETCH
+## Ada 2 contoh query paginaton
+### 1. OFFSET dan FETCH
 
 Minimal version : SQL Server 2012
-
-example:
-	SELECT
-		product_name,
-		list_price
-	FROM
-		production.products
-	ORDER BY
-		list_price,
-		product_name 
-	OFFSET 10 ROWS 
-	FETCH NEXT 10 ROWS ONLY;
+Example:
+>       SELECT	product_name,
+> 		list_price
+> 	FROM
+> 		production.products
+> 	ORDER BY
+> 		list_price,
+> 		product_name 
+> 	OFFSET 10 ROWS 
+> 	FETCH NEXT 10 ROWS ONLY;
 	
 OFFSET : Menentukan jumlah rows untuk di lewati/skip. Mandatory
 FETCH : Menentukan jumlah rows yang akan di tampilkan. Optional
